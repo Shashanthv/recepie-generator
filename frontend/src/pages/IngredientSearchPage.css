@@ -1,0 +1,128 @@
+.ingredient-search-page {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.search-header {
+  text-align: center;
+  margin-bottom: var(--spacing-xl);
+}
+
+.search-header h1 {
+  font-size: 2rem;
+  margin-bottom: var(--spacing-sm);
+  color: var(--text-color);
+}
+
+.search-header p {
+  color: #6c757d;
+  font-size: 1.1rem;
+}
+
+.search-container {
+  background: var(--card-bg);
+  padding: var(--spacing-lg);
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  margin-bottom: var(--spacing-xl);
+}
+
+.search-button {
+  width: 100%;
+  padding: 1rem;
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: var(--border-radius);
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: var(--spacing-md);
+  transition: opacity 0.2s;
+}
+
+.search-button:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.search-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.search-results h2 {
+  margin-bottom: var(--spacing-lg);
+  color: var(--text-color);
+}
+
+.no-results {
+  text-align: center;
+  padding: var(--spacing-xl);
+  color: #6c757d;
+}
+
+.no-results-icon {
+  font-size: 4rem;
+  display: block;
+  margin-bottom: var(--spacing-md);
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.result-item {
+  position: relative;
+}
+
+.match-badge {
+  position: absolute;
+  top: var(--spacing-sm);
+  left: var(--spacing-sm);
+  background: var(--success-color);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.875rem;
+  z-index: 10;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.ingredient-details {
+  background: var(--card-bg);
+  padding: var(--spacing-md);
+  border-radius: 0 0 var(--border-radius) var(--border-radius);
+  font-size: 0.875rem;
+  margin-top: -8px;
+}
+
+.ingredient-details .matched,
+.ingredient-details .missing {
+  margin-bottom: var(--spacing-sm);
+}
+
+.ingredient-details .matched strong {
+  color: var(--success-color);
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.ingredient-details .missing strong {
+  color: var(--error-color);
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.ingredient-details p {
+  color: #6c757d;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .results-grid {
+    grid-template-columns: 1fr;
+  }
+}

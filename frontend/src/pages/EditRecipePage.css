@@ -1,0 +1,5 @@
+.edit-recipe-page h1 {
+  text-align: center;
+  margin-bottom: var(--spacing-lg);
+  color: var(--text-color);
+}
